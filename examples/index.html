@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      import { createApp } from "../src/index.js";
+
+      const app = createApp({
+        root: "#app",
+        state: { count: 0 },
+        render: (s) => `<h1>Count: ${s.count}</h1>`,
+      });
+
+      setInterval(() => app.count++, 1000);
+    </script>
+  </body>
+</html>
